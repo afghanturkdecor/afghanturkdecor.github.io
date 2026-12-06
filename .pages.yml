@@ -1,0 +1,77 @@
+
+media:
+  input: uploads
+  output: /uploads
+
+content:
+  - name: projects
+    label: گالری پروژه‌ها
+    type: file
+    path: data/projects.json
+    list: true
+    fields:
+      - name: title_fa
+        label: عنوان دری
+        type: string
+      - name: title_ps
+        label: عنوان پشتو
+        type: string
+      - name: title_en
+        label: عنوان انگلیسی
+        type: string
+      - name: description_fa
+        label: توضیحات دری
+        type: text
+      - name: description_ps
+        label: توضیحات پشتو
+        type: text
+      - name: description_en
+        label: توضیحات انگلیسی
+        type: text
+      - name: image
+        label: عکس پروژه
+        type: image
+
+  - name: services
+    label: خدمات افغان ترک
+    type: file
+    path: data/services.json
+    list: true
+    fields:
+      - name: title_fa
+        label: نام خدمت به دری
+        type: string
+      - name: title_ps
+        label: نام خدمت به پشتو
+        type: string
+      - name: title_en
+        label: نام خدمت به انگلیسی
+        type: string
+      - name: description_fa
+        label: توضیحات دری
+        type: text
+      - name: description_ps
+        label: توضیحات پشتو
+        type: text
+      - name: description_en
+        label: توضیحات انگلیسی
+        type: text
+
+  - name: site
+    label: اطلاعات شرکت
+    type: file
+    path: data/site.json
+    fields:
+      - name: about_fa
+        label: معرفی شرکت به دری
+        type: text
+      - name: about_ps
+        label: معرفی شرکت به پشتو
+        type: text
+      - name: about_en
+        label: معرفی شرکت به انگلیسی
+        type: text
+
+settings:
+  content:
+    merge: true
