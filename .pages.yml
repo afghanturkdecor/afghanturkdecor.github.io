@@ -99,6 +99,9 @@ content:
       - name: date
         label: تاریخ فعالیت
         type: string
+      - name: image
+        label: عکس فعالیت
+        type: image
 
 settings:
   content:
