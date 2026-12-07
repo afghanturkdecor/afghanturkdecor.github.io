@@ -72,6 +72,34 @@ content:
         label: معرفی شرکت به انگلیسی
         type: text
 
+  - name: activities
+    label: فعالیت‌های تازه
+    type: file
+    path: data/activities.json
+    list: true
+    fields:
+      - name: title_fa
+        label: عنوان فعالیت به دری
+        type: string
+      - name: title_ps
+        label: عنوان فعالیت به پشتو
+        type: string
+      - name: title_en
+        label: عنوان فعالیت به انگلیسی
+        type: string
+      - name: description_fa
+        label: توضیحات فعالیت به دری
+        type: text
+      - name: description_ps
+        label: توضیحات فعالیت به پشتو
+        type: text
+      - name: description_en
+        label: توضیحات فعالیت به انگلیسی
+        type: text
+      - name: date
+        label: تاریخ فعالیت
+        type: string
+
 settings:
   content:
     merge: true
