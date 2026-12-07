@@ -31,6 +31,12 @@ content:
       - name: image
         label: عکس پروژه
         type: image
+      - name: video
+        label: ویدیوی پروژه
+        type: file
+        options:
+          categories: [video]
+          extensions: [mp4, webm, ogg]
 
   - name: services
     label: خدمات افغان ترک
