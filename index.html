@@ -218,7 +218,7 @@ async function loadCmsContent(){
   const [projects,services,activities,site]=await Promise.all([read("data/projects.json"),read("data/services.json"),read("data/activities.json"),read("data/site.json")]);
   if(Array.isArray(projects)){cmsProjects=projects;renderCmsProjects();}
   if(Array.isArray(services)){cmsServices=services;renderCmsServices();}
-  if(Array.isArray(activities)){cmsActivities=activities;renderCmsActivities();}
+  if(Array.isArray(activities)){cmsActivities=activities;renderCmsActivities();renderOrderActivityOptions();}
   if(site&&typeof site==="object"){cmsSite=site;renderCmsSite();}
 }
 
