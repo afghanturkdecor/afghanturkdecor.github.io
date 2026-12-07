@@ -1,0 +1,66 @@
+[
+  {
+    "title_fa": "الماری لباس",
+    "title_ps": "د جامو المارۍ",
+    "title_en": "Wardrobes",
+    "description_fa": "ساخت الماری‌های سفارشی",
+    "description_ps": "د فرمایش له مخې د الماریو جوړول",
+    "description_en": "Custom wardrobe construction"
+  },
+  {
+    "title_fa": "کابینت آشپزخانه",
+    "title_ps": "د پخلنځي کابینې",
+    "title_en": "Kitchen Cabinets",
+    "description_fa": "طراحی و اجرای کابینت",
+    "description_ps": "د کابینې ډیزاین او اجرا",
+    "description_en": "Kitchen cabinet design and installation"
+  },
+  {
+    "title_fa": "دیکور تلویزیون",
+    "title_ps": "د ټلوېزیون ډیکور",
+    "title_en": "TV Wall Decor",
+    "description_fa": "ساخت دیوار و پنل تلویزیون",
+    "description_ps": "د ټلوېزیون دیوال او پینل جوړول",
+    "description_en": "TV walls and decorative panels"
+  },
+  {
+    "title_fa": "تخت خواب",
+    "title_ps": "کټونه",
+    "title_en": "Beds",
+    "description_fa": "تخت‌های یک‌نفره و دونفره",
+    "description_ps": "یو نفره او دوه نفره کټونه",
+    "description_en": "Single and double beds"
+  },
+  {
+    "title_fa": "دیکور فروشگاه‌ها",
+    "title_ps": "د دوکانونو ډیکور",
+    "title_en": "Shop Decoration",
+    "description_fa": "دیکور فروشگاه‌ها پذیرفته میشود",
+    "description_ps": "د دوکانونو ډیکور فرمایشونه منل کېږي",
+    "description_en": "Shop decoration orders accepted"
+  },
+  {
+    "title_fa": "میز کار و فایل کابینت",
+    "title_ps": "مېزونه او دفتري کابینې",
+    "title_en": "Office Desks & Cabinets",
+    "description_fa": "تجهیزات و دیکور اداری",
+    "description_ps": "دفتري وسایل او ډیکور",
+    "description_en": "Office furniture and decoration"
+  },
+  {
+    "title_fa": "پارکت چوبی",
+    "title_ps": "پارکېټ",
+    "title_en": "Parquet Flooring",
+    "description_fa": "برای اتاق‌ها، سالن‌ها و دفاتر",
+    "description_ps": "د خونو، تالارونو او دفترونو لپاره",
+    "description_en": "For rooms, halls and offices"
+  },
+  {
+    "title_fa": "پنل‌های دکوراتیف",
+    "title_ps": "د دېوال ډیکور پینلونه",
+    "title_en": "Decorative Wall Panels",
+    "description_fa": "اجرای پنل‌های دیواری",
+    "description_ps": "د دېوال پینلونو نصب",
+    "description_en": "Decorative wall panel installation"
+  }
+]
